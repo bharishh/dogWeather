@@ -2,10 +2,10 @@ import SearchBar from "./components/SearchBar";
 import WeatherCard from "./components/WeatherCard";
 import DogAdvice from "./components/DogAdvice";
 import Forecast from "./components/Forecast";
-import { useWeather } from "./hooks/useWeather";
+import { weatherAPI } from "./hooks/weatherAPI.js";
 
 export default function App() {
-    const { weather, forecast, fetchWeather, loading, error } = useWeather();
+    const { weather, forecast, fetchWeather, loading, error } = weatherAPI();
 
     return (
         <div>

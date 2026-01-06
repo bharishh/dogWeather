@@ -1,7 +1,7 @@
 import {useState} from 'react';
 
 
-export function useWeather()
+export function weatherAPI()
 {
     const [weather, setWeather] = useState([]);
     const [forecast, setForecast] = useState([]);

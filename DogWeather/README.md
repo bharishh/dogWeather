@@ -1,16 +1,24 @@
-# React + Vite
+# Projet DogWeather
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ > Objectifs :
+- Comprendre comment récupérer les données depuis une API Météo
+- Créer une interface utilisateur interactive en React
+- Afficher des conseils pratiques selon la météo
 
-Currently, two official plugins are available:
+> Fonctionnalités :
+- Recherche par ville
+- Affichage météo : température, condition, icône
+- Conseil pour la sortie du chien
+- Prévision sur 3 jours
+- Design réactif et couleurs dynamiques selon la météo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+> Technologies :
+- Frontend : React (hooks, composants, utils)
+- API :  Open-Meteo
+- Styling : Css
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+> Composants :
+- SearchBar : pour entrer le nom de la ville
+- WeatherCard : pour afficher la météo + les conseils
+- Forecast : pour la prévision des 3 jours
+- weatherAPI.js : service pour récupérer les données
